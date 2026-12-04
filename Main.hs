@@ -1,8 +1,10 @@
-module Main where 
+module Main where
 
+import Interpreter
 import Lexer
 import Parser
 import TypeChecker
-import Interpreter
 
-main = getContents >>= print . eval . typecheck . parser . lexer 
+-- Pipeline completo: léxico -> sintático -> tipos -> avaliação
+main :: IO ()
+main = getContents >>= putStrLn . pretty . eval . typecheck . parser . lexer

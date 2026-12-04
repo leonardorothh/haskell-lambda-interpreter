@@ -1,0 +1,4 @@
+-- Construção de listas com :: e literal
+-- esperado: [0, 1, 2, 3]
+let xs = [1, 2, 3] in
+0 :: xs

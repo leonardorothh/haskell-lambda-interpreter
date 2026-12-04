@@ -1,0 +1,5 @@
+-- Função que recebe uma lista
+-- esperado: 7
+let primeiroOu = \padrao : Int -> \xs : [Int] ->
+  if isEmpty xs then padrao else head xs
+in primeiroOu 0 [7, 8] + primeiroOu 0 (nil Int)

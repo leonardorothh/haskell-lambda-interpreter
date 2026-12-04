@@ -1,0 +1,6 @@
+-- head, tail e isEmpty
+-- esperado: 30
+let xs = [10, 20] in
+if isEmpty xs
+  then 0
+  else head xs + head (tail xs)
