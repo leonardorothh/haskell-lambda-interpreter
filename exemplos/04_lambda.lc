@@ -1,0 +1,3 @@
+-- Função de ordem superior: aplica f duas vezes
+-- esperado: 12
+(\f : (Int -> Int) -> f (f 3)) (\n : Int -> n * 2)

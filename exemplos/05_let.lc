@@ -1,0 +1,5 @@
+-- let com função de dois argumentos
+-- esperado: 42
+let soma = \x : Int -> \y : Int -> x + y in
+let quarenta = 40 in
+soma quarenta 2

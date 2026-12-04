@@ -1,0 +1,4 @@
+-- Lista de funções
+-- esperado: 25
+let fs = [\x : Int -> x + 1, \x : Int -> x * x] in
+head (tail fs) 5

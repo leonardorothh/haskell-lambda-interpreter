@@ -1,0 +1,3 @@
+-- Condicional
+-- esperado: 100
+if 10 >= 5 then 10 * 10 else 0

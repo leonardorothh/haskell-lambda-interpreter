@@ -1,0 +1,10 @@
+# Material da disciplina e testes locais
+slides/
+testes/
+
+# Gerado pelo happy a partir de Parser.y
+Parser.hs
+
+# Artefatos de compilação
+*.hi
+*.o
